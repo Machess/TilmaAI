@@ -1,5 +1,29 @@
 [
   {
+    "id": "rss-openai-reverses-cursor-cutoff-after-new--1796277597721-0",
+    "title": "OpenAI reverses Cursor cutoff after new deal with SpaceX",
+    "subtitle": "Despite the long and rocky history of the leaders of these two companies, OpenAI has decided not to ditch Cursor after…",
+    "color": "yellow",
+    "date": "2026-12-03",
+    "content": "# Summary\n\nDespite the long and rocky history of the leaders of these two companies, OpenAI has decided not to ditch Cursor after…\n\n# About This Story\n\n* **Source:** TechCrunch\n* **Published:** 2026-12-03\n\n**[Read the full story →](https://techcrunch.com/2026/12/02/openai-reverses-cursor-cutoff-after-new-deal-with-spacex/)**"
+  },
+  {
+    "id": "rss-bernie-sanders-declares-ai-a-national-em-1796277597721-1",
+    "title": "Bernie Sanders declares AI a ‘national emergency’ and calls upon Congress to ‘prevent a catastrophe for humanity’",
+    "subtitle": "The senator's warning comes at a time when AI is front of mind on Capitol Hill as Nvidia CEO Jensen Huang testifies…",
+    "color": "yellow",
+    "date": "2026-12-02",
+    "content": "# Summary\n\nThe senator's warning comes at a time when AI is front of mind on Capitol Hill as Nvidia CEO Jensen Huang testifies…\n\n# About This Story\n\n* **Source:** TechCrunch\n* **Published:** 2026-12-02\n\n**[Read the full story →](https://techcrunch.com/2026/12/02/bernie-sanders-declares-ai-a-national-emergency-and-calls-upon-congress-to-prevent-a-catastrophe-for-humanity/)**"
+  },
+  {
+    "id": "rss-perplexity-caught-an-autonomous-ai-hacke-1796277597721-2",
+    "title": "Perplexity caught an autonomous AI hacker trying to steal tokens",
+    "subtitle": "The cyberattack targeting Perplexity was carried out using an open source harness called Cairn, similar to the widely…",
+    "color": "yellow",
+    "date": "2026-12-02",
+    "content": "# Summary\n\nThe cyberattack targeting Perplexity was carried out using an open source harness called Cairn, similar to the widely…\n\n# About This Story\n\n* **Source:** TechCrunch\n* **Published:** 2026-12-02\n\n**[Read the full story →](https://techcrunch.com/2026/12/02/perplexity-caught-an-autonomous-ai-hacker-trying-to-steal-tokens/)**"
+  },
+  {
     "id": "rss-you-can-now-use-claude-by-talking-to-you-1796172598662-0",
     "title": "You can now use Claude by talking to your Apple Watch",
     "subtitle": "A new dedicated Claude app for Apple Watch means users can connect with their chatbot through simple verbal commands.",
@@ -134,29 +158,5 @@
     "color": "yellow",
     "date": "2026-11-25",
     "content": "# Summary\n\nOpenAI will introduce a single usage meter across ChatGPT as it combines the Chat and Work experiences.\n\n# About This Story\n\n* **Source:** TechCrunch\n* **Published:** 2026-11-25\n\n**[Read the full story →](https://techcrunch.com/2026/11/25/openai-says-heavy-chatgpt-users-may-hit-limits-sooner-as-it-merges-chat-and-work/)**"
-  },
-  {
-    "id": "rss-anthropic-s-dario-amodei-calls-accusatio-1795709273324-2",
-    "title": "Anthropic’s Dario Amodei calls accusations of surrendering human control to AI ‘absurd’",
-    "subtitle": "Anthropic CEO Dario Amodei pushes back against rivals’ accusations that he favors surrendering human agency to AI, even…",
-    "color": "yellow",
-    "date": "2026-11-25",
-    "content": "# Summary\n\nAnthropic CEO Dario Amodei pushes back against rivals’ accusations that he favors surrendering human agency to AI, even…\n\n# About This Story\n\n* **Source:** TechCrunch\n* **Published:** 2026-11-25\n\n**[Read the full story →](https://techcrunch.com/2026/11/25/anthropics-dario-amodei-calls-accusations-of-surrendering-human-control-to-ai-absurd/)**"
-  },
-  {
-    "id": "rss-ai-data-centers-are-becoming-harder-to-b-1795624538826-0",
-    "title": "AI data centers are becoming harder to build, and neoclouds are feeling it",
-    "subtitle": "⁠Nvidia has made clear⁠ it won&#8217;t backstop an AI data center until it&#8217;s nearly ready to run, and…",
-    "color": "yellow",
-    "date": "2026-11-25",
-    "content": "# Summary\n\n⁠Nvidia has made clear⁠ it won&#8217;t backstop an AI data center until it&#8217;s nearly ready to run, and…\n\n# About This Story\n\n* **Source:** TechCrunch\n* **Published:** 2026-11-25\n\n**[Read the full story →](https://techcrunch.com/podcast/ai-data-centers-are-becoming-harder-to-build-and-neoclouds-are-feeling-it/)**"
-  },
-  {
-    "id": "rss-amazon-and-meta-reportedly-in-talks-to-l-1795624538826-1",
-    "title": "Amazon and Meta reportedly in talks to lift blockade on AI agent Muse",
-    "subtitle": "Amazon and Meta are discussing a potential deal that would end a two-month-long blockade of Muse.",
-    "color": "yellow",
-    "date": "2026-11-25",
-    "content": "# Summary\n\nAmazon and Meta are discussing a potential deal that would end a two-month-long blockade of Muse.\n\n# About This Story\n\n* **Source:** TechCrunch\n* **Published:** 2026-11-25\n\n**[Read the full story →](https://techcrunch.com/2026/11/25/amazon-and-meta-reportedly-in-talks-to-lift-blockade-on-ai-agent-muse/)**"
   }
 ]
